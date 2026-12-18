@@ -1,0 +1,2 @@
+﻿# 本專案的 Python 網頁伺服器只使用標準函式庫，無需安裝額外套件。
+# 瀏覽器端使用 CDN 載入 @mediapipe/tasks-vision 0.10.21。
