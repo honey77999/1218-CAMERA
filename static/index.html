@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>手勢偵測圖片播放器</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header><div><p class="eyebrow">GESTURE GALLERY</p><h1>揮揮手，換張風景</h1><p class="intro">用手勢瀏覽圖片，讓每一次切換都更自然。</p></div><span class="badge">● 瀏覽器即時辨識</span></header>
+    <section class="workspace">
+      <article class="panel"><div class="panel-head"><div><span class="number">01 / CAMERA</span><h2>手勢偵測</h2></div><span id="status" class="status" aria-live="polite">攝影機尚未啟動</span></div>
+        <div class="mode-controls" role="group" aria-label="選擇偵測項目"><button id="hand-mode" class="primary" aria-pressed="true">✋ 手勢偵測</button><button id="face-mode" aria-pressed="false">☺ 表情偵測</button></div><div class="camera"><video id="video" autoplay playsinline muted></video><canvas id="overlay"></canvas><div id="camera-placeholder"><span class="camera-icon">◎</span><p>開啟攝影機，開始手勢控制</p></div></div>
+        <div class="camera-actions"><button id="start" class="primary">開啟攝影機</button><button id="stop" disabled>關閉攝影機</button></div>
+        <p class="hint">請允許攝影機權限，並將單手置於畫面中。影像在瀏覽器中處理。</p>
+      </article>
+      <article class="panel"><div class="panel-head"><div><span class="number">02 / GALLERY</span><h2>圖片展示</h2></div><span id="counter" class="counter"></span></div>
+        <div class="picture"><img id="image" alt="展示圖片"><span id="caption" class="caption"></span></div>
+        <div class="controls"><button id="first" aria-label="第一張">«</button><button id="prev">← 上一張</button><button id="next">下一張 →</button><button id="last" aria-label="最後一張">»</button></div>
+        <div class="upload"><label for="files">＋ 選擇自己的圖片</label><input id="files" type="file" accept="image/*" multiple><span>可一次選擇多張圖片</span></div>
+      </article>
+    </section>
+    <section class="guide"><div><span class="number">HOW TO PLAY</span><h2>四個簡單手勢</h2><p>手掌平穩面向鏡頭，依畫面方向移動。</p></div><div class="gesture"><b>←</b><span>手掌向左移<small>上一張</small></span></div><div class="gesture"><b>→</b><span>手掌向右移<small>下一張</small></span></div><div class="gesture"><b>☝</b><span>只伸食指<small>第一張</small></span></div><div class="gesture"><b>✋</b><span>只伸小指<small>最後一張</small></span></div></section>
+    <footer>GESTURE GALLERY <span>在瀏覽器中探索更多可能</span></footer>
+  </main><script type="module" src="app.js"></script>
+</body></html>
